@@ -11,4 +11,5 @@
 | `hpi` | ~many | *****Index()** + others | Unified house price index object (S3 list) containing data, model and index as well as additional analytics that can be added to it.  
 | `indexvolatility` | NONE | **calcVolatility()** | contains rolling, mean and median volatility of an index | 
 | `indexsmooth` | `ts` | **smoothIndex()** | smooths an index based on the order argument | 
-| `hpiseries` | `hpiindex`, ~`ts`| **createSeries** | creates a series of indexes that grow in length |
+| `hpiseries` | `hpiindex`, ~`ts`| **createSeries()** | creates a series of indexes that grow in length |
+| `hpirevision` | NONE | **calcRevision()** | Calculate the period, mean and median revision |
