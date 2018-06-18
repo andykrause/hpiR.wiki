@@ -5,3 +5,4 @@
 | `hed` | `hpi_df`, `data.frame` | **hedCreatTrans()** | Data.frame of transactions with some standardized field names for use in hedonic model approach |
 | `hpimodel` | NONE | **hpiModel()** | Flexible list containing results of the particular model selected |
 | `hpiindex` | ~`ts` | **modelToIndex()** | List containing index information.  `index` slot is a `ts` object |
+| `indexplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for an index |
