@@ -6,3 +6,4 @@
 | `hpimodel` | NONE | **hpiModel()** | Flexible list containing results of the particular model selected |
 | `hpiindex` | ~`ts` | **modelToIndex()** | List containing index information.  `index` slot is a `ts` object |
 | `indexplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for an index |
+| `hpi` | ~many | ** ***Index() ** + others | Unified house price index object (S3 list) containing data, model and index as well as additional analytics that can be added to it.  
