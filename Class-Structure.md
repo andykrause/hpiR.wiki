@@ -4,6 +4,8 @@
 | `rt` | `hpi_df`, `data.frame` | **rtCreateTrans()** | Data.frame of repeat transactions with standardized field names |
 | `hed` | `hpi_df`, `data.frame` | **hedCreatTrans()** | Data.frame of transactions with some standardized field names for use in hedonic model approach |
 | `hpimodel` | NONE | **hpiModel()** | Flexible list containing results of the particular model selected |
+| `rtmod` | NONE | **rtModel()** | List containing model results of repeat transaction model
+| `hedmod` | NONE | **hedModel()** | List containing model results of hedonic model
 | `hpiindex` | ~`ts` | **modelToIndex()** | List containing index information.  `index` slot is a `ts` object |
 | `indexplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for an index |
 | `hpi` | ~many | *****Index()** + others | Unified house price index object (S3 list) containing data, model and index as well as additional analytics that can be added to it.  
