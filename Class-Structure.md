@@ -13,3 +13,5 @@
 | `indexsmooth` | `ts` | **smoothIndex()** | smooths an index based on the order argument | 
 | `hpiseries` | `hpiindex`, ~`ts`| **createSeries()** | creates a series of indexes that grow in length |
 | `hpirevision` | NONE | **calcRevision()** | Calculate the period, mean and median revision |
+| `indexerrors` | `data.frame` | **calcAccuracy()**, and subordinates | Calculate the error |
+| `hpiblend` | `hpiindex`, `ts` | **blendIndexes()** | Blended two or more indexes | 
