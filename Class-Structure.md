@@ -1,5 +1,5 @@
 | Type | Class | Inherits | Created by | Description |
-| :----- | :-----: | :-----: | :------ | 
+| :----- | :----- | :-----: | :-----: | :------ | 
 | **Master** | | | | |
 | `hpi` | ~many | *****Index()** + others | Unified house price index object (S3 list) containing data, model and index as well as additional analytics that can be added to it.  
 ||||||
