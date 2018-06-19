@@ -8,10 +8,10 @@
 | | `rt` | `hpi_df`, `data.frame` | **rtCreateTrans()** | Data.frame of repeat transactions with standardized field names |
 | | `hed` | `hpi_df`, `data.frame` | **hedCreatTrans()** | Data.frame of transactions with some standardized field names for use in hedonic model approach |
 ||||||
-| **Data** | | | | |
-| | `hpimodel` | NONE | **hpiModel()** | Flexible list containing results of the particular model selected |
-| | `rtmod` | NONE | **rtModel()** | List containing model results of repeat transaction model
-| | `hedmod` | NONE | **hedModel()** | List containing model results of hedonic model
+| **Model** | | | | |
+| | `hpimodel` | Multiple (ex. `lm`) | **hpiModel()** | Flexible list containing results of the particular model selected |
+| | `rtmod` | Multiple (ex. `lm`) | **rtModel()** | List containing model results of repeat transaction model
+| | `hedmod` | Multiple (ex. `lm`) | **hedModel()** | List containing model results of hedonic model
 ||||||
 | **Index** | | | | |
 | | `hpiindex` | ~`ts` | **modelToIndex()** | List containing index information.  `index` slot is a `ts` object |
@@ -26,3 +26,9 @@
 ||||||
 | **Visualization** | | | | |
 | | `indexplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for an index |
+| | `smoothplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for a smoothed index |
+| | `blendplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for a blended index |
+| | `revisionplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for revision statistics |
+| | `seriesplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for an index series |
+
+
