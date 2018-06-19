@@ -30,5 +30,7 @@
 | | `blendplot` | `gg', 'ggplot' | **plot.hpiblend()** | Plotting object for a blended index |
 | | `revisionplot` | `gg', 'ggplot' | **plot.hpirevision()** | Plotting object for revision statistics |
 | | `seriesplot` | `gg', 'ggplot' | **plot.hpiseries()** | Plotting object for an index series |
+| | `volatiltyplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for an index |
+| | `errorplot` | `gtable', 'gTree', 'grob', 'gDesc' | **plot.indexerrors()** | Plotting object for a error results|
 
 
