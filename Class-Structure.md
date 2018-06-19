@@ -1,7 +1,7 @@
 | Type | Class | Inherits | Created by | Description |
 | :----- | :----- | :-----: | :-----: | :------ | 
 | **Master** | | | | |
-| `hpi` | ~many | *****Index()** + others | Unified house price index object (S3 list) containing data, model and index as well as additional analytics that can be added to it.  
+| | `hpi` | ~many | *****Index()** + others | Unified house price index object (S3 list) containing data, model and index as well as additional analytics that can be added to it.  
 ||||||
 | **Data** | | | | |
 | | `hpi_df` | `data.frame` | **dateToPeriod()** | Transaction data.frame with dates converted to relative periods |
