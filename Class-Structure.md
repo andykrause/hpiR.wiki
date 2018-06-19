@@ -26,9 +26,9 @@
 ||||||
 | **Visualization** | | | | |
 | | `indexplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for an index |
-| | `smoothplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for a smoothed index |
-| | `blendplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for a blended index |
-| | `revisionplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for revision statistics |
-| | `seriesplot` | `gg', 'ggplot' | **plot.hpiindex()** | Plotting object for an index series |
+| | `smoothplot` | `gg', 'ggplot' | **plot.indexsmooth()** | Plotting object for a smoothed index |
+| | `blendplot` | `gg', 'ggplot' | **plot.hpiblend()** | Plotting object for a blended index |
+| | `revisionplot` | `gg', 'ggplot' | **plot.hpirevision()** | Plotting object for revision statistics |
+| | `seriesplot` | `gg', 'ggplot' | **plot.hpiseries()** | Plotting object for an index series |
 
 
